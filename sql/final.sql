@@ -1,4 +1,4 @@
-USe ecommerce_sales_db;
+Use ecommerce_sales_db;
 
 CREATE TABLE monthly_summary (
     Year INT,
